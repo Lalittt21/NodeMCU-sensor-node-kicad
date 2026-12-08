@@ -1,0 +1,28 @@
+# KiCad local UI state, locks, backups, and generated caches
+*.kicad_prl
+*.lck
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+fp-info-cache
+_autosave-*
+*.autosave
+
+# Local work history and temporary files
+.history/
+tmp/
+.codex/
+.agents/
+.aws/
+.env
+.env.*
+
+# Superseded local report; final reports are in output/checks/
+/DRC.rpt
+/output/pdf/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,12 @@
+Reference,Quantity,Value,Function,Footprint
+U1,1,NodeMCU v1.0 ESP-12E,Wi-Fi module,NodeMCU_Lab:NodeMCU_ESP12E_Lab_W22.86mm
+J1,1,5V_PWR_IN,5 V power input,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J2,1,ADC_SENSOR,Analog sensor connector,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+J3,1,I2C_OLED,I2C peripheral connector,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+C1,1,100uF,3.3 V bulk decoupling,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm
+C2,1,100nF,3.3 V bypass capacitor,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C3,1,1uF,ADC filter capacitor,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+R1,1,10k,ADC series filter resistor,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R2 R3,2,4.7k,I2C pull-up resistors,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R4,1,330R,LED current-limiting resistor,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+D1,1,LED_GREEN,3.3 V power indicator,LED_THT:LED_D5.0mm
